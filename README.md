@@ -174,7 +174,7 @@ that links it to this repository, workflow and commit. Versions before 1.0.2-bet
 Check the NuGet.org signature first:
 
 ```bash
-curl -fLo package.nupkg https://api.nuget.org/v3-flatcontainer/activout.c9.markdownrenderer/1.0.2-beta1/activout.c9.markdownrenderer.1.0.2-beta1.nupkg
+curl -fLo package.nupkg https://api.nuget.org/v3-flatcontainer/activout.c9.markdownrenderer/1.1.0/activout.c9.markdownrenderer.1.1.0.nupkg
 dotnet nuget verify package.nupkg --all -v normal
 ```
 
@@ -186,7 +186,7 @@ zip -d package.nupkg .signature.p7s
 gh attestation verify package.nupkg -R activout/Activout.C9.MarkdownRenderer
 ```
 
-From the next release on, the `.nupkg` files are also on the [GitHub releases](https://github.com/activout/Activout.C9.MarkdownRenderer/releases).
+From 1.1.0 on, the `.nupkg` files are also on the [GitHub releases](https://github.com/activout/Activout.C9.MarkdownRenderer/releases).
 They don't have that signature, so `gh attestation verify` works on them as they are.
 
 ## Licence
